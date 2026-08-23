@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stepktoder"
+version = "0.1.0"
+description = "Function-level execution supervision for code preference optimization"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stepktoder*"]
