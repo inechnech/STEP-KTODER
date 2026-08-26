@@ -167,5 +167,3 @@ If you find this repo useful, please cite:
   url={https://arxiv.org/abs/2608.23632}
 }
 ```
-
-The BibTeX entry will be added soon.
