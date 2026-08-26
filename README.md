@@ -154,4 +154,18 @@ torchrun --standalone --nproc-per-node 2 \
 ```
 ## Citation
 
+If you find this repo useful, please cite:
+
+```bibtex
+@misc{nechnech2026functionlevelexecutionfeedbackcode,
+  title={Function-Level Execution Feedback for Code Preference Optimization},
+  author={Idris Nechnech and Sehwan Kim and Jimin Seo and Yeongoon Kim and Minhae Oh and Sangwoo Hong and Jungwoo Lee},
+  year={2026},
+  eprint={2608.23632},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2608.23632}
+}
+```
+
 The BibTeX entry will be added soon.
